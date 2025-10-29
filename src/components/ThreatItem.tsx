@@ -20,9 +20,9 @@ const ThreatItem = ({ threat, onClick }: Props) => (
   >
     <div className="flex flex-col md:flex-row gap-2 md:gap-0 justify-between items-start md:items-center">
       <div>
-        <div className="font-semibold">{threat.details.subject}</div>
-        <div className="text-sm text-gray-600">{threat.details.sender}</div>
-        <div className="text-xs text-gray-500">{formatTimestamp(threat.timestamp)}</div>
+        <div className="font-semibold flex items-center"> <p>{threat.details.subject}</p></div>
+        <div className="text-sm text-gray-600 flex items-center"> <p>Sender: </p><p>{threat.details.sender}</p></div>
+        <div className="text-xs text-gray-500 flex items-center"> <p>Timestamp: </p><p>{formatTimestamp(threat.timestamp)}</p></div>
       </div>
       <div className="flex flex-col md:items-end">
         <span className={`text-white px-2 py-1 rounded ${getRiskColor(threat.risk_score)}`}>
