@@ -9,7 +9,7 @@ interface Props {
 const getRiskColor = (score: number) => {
   if (score >= 90) return 'bg-red-600';
   if (score >= 70) return 'bg-yellow-500';
-  if (score >= 40) return 'bg-green-400';
+  if (score >= 40) return 'bg-blue-400';
   return 'bg-gray-300';
 };
 
